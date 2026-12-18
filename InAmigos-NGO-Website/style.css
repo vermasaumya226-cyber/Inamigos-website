@@ -1,0 +1,354 @@
+* {
+    margin : 0;
+    padding : 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+}
+
+#brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#ngo-name {
+    font-size: 22px;
+    font-weight: bold;
+    color: black;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(2, 105, 105);
+}
+
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 30px;
+    background-color: white;
+    color: black;
+    gap: 25px;
+    border-bottom: 5px solid #e5e7eb;
+}
+
+#logo {
+    width: auto;
+    height: 60px;
+
+}
+
+#nav-links {
+    display: flex;
+    gap: 15px;
+}
+
+a {
+    color: black;
+    font-size: large;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: rgb(77, 68, 122);
+}
+
+#home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 60px;
+    gap: 40px;
+    background-color: #f4f7fb;
+    color: #111827;
+}
+
+#hero-content {
+    width: 45%;
+    padding: 10px;
+    font-size: 20px;
+}
+
+#hero-image {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#hero-image img {
+   width: 100%;
+   height: auto;
+   object-fit: cover;
+   border-radius: 10px;
+   max-width: 500px;
+   display: block;
+}
+
+p {
+    font-size: medium;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    margin-right: 20px;
+    margin-top: 20px;
+}
+
+#hero-btn {
+    display: inline-block;
+    background-color:rgb(186, 212, 234);
+    padding: 10px;
+    font-weight: bold;
+}
+
+#about {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 60px;
+    gap: 40px;
+    background-color: white ;
+    flex-direction: row-reverse;
+    color: #111827;
+}
+
+#pro {
+    text-align: center;
+    padding: 15px 10px;
+    color: #111827;
+}
+
+#about-content {
+    width: 45%;
+    padding: 10px;
+    font-size: 20px;
+}
+
+#about-image {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#about-image img {
+   width: 100%;
+   height: auto;
+   object-fit: cover;
+   border-radius: 10px;
+   max-width: 500px;
+   display: block;
+}
+
+#projects {
+    background-color: #f8f9fa;
+}
+#project-grid {
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   max-width: 1150px;
+   margin: 0 auto;;
+   gap: 30px;
+   padding: 20px 40px;
+}
+
+.pro-card {
+   background-color: white;
+   width: 300px;
+   padding: 20px 25px ;
+   border-radius: 15px;
+   box-shadow: 0px 4px 12px;
+   text-align: center;
+   transition: all 0.3s ease-in;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+
+.pro-card img{
+   width: 100%;
+   height: 180px;
+   object-fit: contain;
+   background-color: #f4f7fb;
+   border-radius: 10px;
+   margin-bottom: 12px;
+   /* width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: top; /* Photo ko upar se focus karega, neeche se halka crop hoga */
+    /* border-radius: 10px;
+    margin-bottom: 12px; */ 
+}
+
+.pro-card:hover {
+   box-shadow:0px 4px 10px rgba(0,0,0,0.2) ;
+   transform: translateY(-5px);
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    #project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    #project-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+
+    #home {
+        flex-direction: column;
+        padding: 30px 20px;
+        gap: 25px;
+    }
+
+    #hero-content {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    #hero-image {
+        width: 100%;
+    }
+
+    #hero-image img {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    #about {
+        flex-direction: column;
+        padding: 30px 20px;
+        gap: 25px;
+    }
+
+    #about-content {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    #about-image {
+        width: 100%;
+    }
+
+    #about-image img {
+        width: 100%;
+    }
+}
+
+#us {
+    text-align: center;
+    padding: 10px;
+}
+
+#contact {
+    /* display: flex;
+    gap: 15px; */
+    padding: 50px 40px;
+    background-color:#eef3f8;
+    align-items: center;
+}
+
+#contact h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 35px;
+    color: #111827;
+}
+
+#contact-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+#contact-form {
+    width: 50%;
+    /* padding: 10px 12px;
+    border-radius: 10px; */
+    background-color: #ffffff;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+#contact-form h3 {
+    font-size: 20px;
+    margin-bottom: 18px;
+    color: #111827;
+}
+
+#contact-form label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #333333;
+}
+
+#contact-form input, 
+#contact-form textarea {
+    width: 100%;
+    padding: 10px 10px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+#contact-form button {
+    width: 100%;
+    background-color: #2563eb;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#contact-form button:hover {
+    background-color: #1d4ed8;
+}
+
+@media (max-width: 768px) {
+    #contact-container {
+        flex-direction: column;
+    }
+    #contact-info,
+    #contact-form {
+        width: 100%;
+    }
+}
+
+footer {
+    background-color: #1e293b;
+    text-align: center;
+    padding : 25px;
+    line-height: 1.6;
+    color: #ffffff;
+}
+
+#endp {
+    font-size: 28px;
+}
+
+.end {
+    color: white;
+}

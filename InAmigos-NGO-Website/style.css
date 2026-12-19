@@ -1,11 +1,22 @@
+html {
+    scroll-behavior: smooth;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden; /* Screen bilkul left-right nahi hilegi */
+}
+
 * {
-    margin : 0;
-    padding : 0;
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
 body {
     background-color: white;
+    font-family: 'Poppins', sans-serif;
 }
 
 #brand {
@@ -17,7 +28,6 @@ body {
 #ngo-name {
     font-size: 22px;
     font-weight: bold;
-    color: black;
     font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     color: rgb(2, 105, 105);
 }
@@ -31,6 +41,9 @@ body {
     color: black;
     gap: 25px;
     border-bottom: 5px solid #e5e7eb;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
 #logo {
@@ -66,17 +79,58 @@ a:hover {
     color: #111827;
 }
 
+#hero-badge {
+    display: inline-block;
+    background-color: #dbeafe;
+    color: #1d4ed8;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+#hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+#hero-btn-outline {
+    display: inline-block;
+    border: 2px solid #2563eb;
+    color: #2563eb;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+#hero-btn-outline:hover {
+    background-color: #2563eb;
+    color: white;
+}
 #hero-content {
     width: 45%;
     padding: 10px;
     font-size: 20px;
 }
 
+.highlight {
+    color: #2563eb; 
+} 
+
 #hero-image {
     width: 50%;
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+#hero-tags {
+    font-size: 14px;
+    color: #64748b; /* Soft grey-blue color */
+    margin-top: 20px;
+    font-weight: 500;
 }
 
 #hero-image img {
@@ -86,21 +140,30 @@ a:hover {
    border-radius: 10px;
    max-width: 500px;
    display: block;
+   box-shadow: 0px 12px 28px rgba(0, 0, 0, 0.12);
 }
 
 p {
     font-size: medium;
     line-height: 1.6;
     margin-bottom: 20px;
-    margin-right: 20px;
+    margin-right: 15px 0;
     margin-top: 20px;
 }
 
 #hero-btn {
     display: inline-block;
-    background-color:rgb(186, 212, 234);
-    padding: 10px;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 6px;
     font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+#hero-btn:hover {
+    background-color: #1d4ed8;
+    color: white;
 }
 
 #about {
@@ -114,11 +177,6 @@ p {
     color: #111827;
 }
 
-#pro {
-    text-align: center;
-    padding: 15px 10px;
-    color: #111827;
-}
 
 #about-content {
     width: 45%;
@@ -134,23 +192,30 @@ p {
 }
 
 #about-image img {
-   width: 100%;
-   height: auto;
-   object-fit: cover;
-   border-radius: 10px;
-   max-width: 500px;
-   display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+    max-width: 500px;
+    display: block;
 }
 
 #projects {
     background-color: #f8f9fa;
 }
+
+#pro {
+    text-align: center;
+    padding: 15px 10px;
+    color: #111827;
+}
+
 #project-grid {
    display: flex;
    flex-wrap: wrap;
    justify-content: center;
    max-width: 1150px;
-   margin: 0 auto;;
+   margin: 0 auto;
    gap: 30px;
    padding: 20px 40px;
 }
@@ -160,12 +225,19 @@ p {
    width: 300px;
    padding: 20px 25px ;
    border-radius: 15px;
-   box-shadow: 0px 4px 12px;
+   box-shadow: 0px 4px 12px ;
    text-align: center;
    transition: all 0.3s ease-in;
    display: flex;
    flex-direction: column;
    align-items: center;
+}
+
+.pro-card a {
+    margin-top: auto;
+    padding-top: 10px;
+    color: #2563eb;
+    font-size: 15px;
 }
 
 .pro-card img{
@@ -202,17 +274,31 @@ p {
     }
 }
 
-@media (max-width: 480px) {
-
+@media (max-width: 768px) {
     #home {
         flex-direction: column;
-        padding: 30px 20px;
+        padding: 30px 20px; /* Proper side padding taaki left se na kate */
         gap: 25px;
+        text-align: center; /* Text aur badge center mein clean dikhenge */
     }
 
     #hero-content {
         width: 100%;
-        font-size: 16px;
+        padding: 0;
+        margin: 0;
+    }
+
+    #hero-content h1 {
+        font-size: 28px; /* Phone ke liye proper heading size */
+        line-height: 1.3;
+    }
+
+    #hero-content p {
+        margin: 15px 0; /* Right margin 20px ko hata kar 0 kar diya */
+    }
+
+    #hero-buttons {
+        justify-content: center; /* Dono buttons center mein */
     }
 
     #hero-image {
@@ -221,6 +307,8 @@ p {
 
     #hero-image img {
         width: 100%;
+        max-width: 100%;
+        height: auto;
     }
 }
 
@@ -310,6 +398,13 @@ p {
     font-family: inherit;
 }
 
+#contact-form input:focus,
+#contact-form textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
 #contact-form button {
     width: 100%;
     background-color: #2563eb;
@@ -345,10 +440,71 @@ footer {
     color: #ffffff;
 }
 
+#impact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    background-color: #2563eb; /* Hero & Submit button wala same blue */
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.impact-box h3 {
+    font-size: 36px;
+    margin-bottom: 5px;
+    color: white;
+}
+
+.impact-box p {
+    font-size: 16px;
+    margin: 0;
+    color: #e0e7ff; /* Halka off-white jo blue par clean dikhe */
+}
+
+/* Mobile view ke liye */
+@media (max-width: 600px) {
+    #impact {
+        gap: 25px;
+        flex-direction: column;
+    }
+}
+
 #endp {
     font-size: 28px;
 }
 
 .end {
-    color: white;
+    color: #93c5fd; 
+    text-decoration: underline;
+}
+
+/* Mobile Navbar Fix */
+@media (max-width: 600px) {
+    #navbar {
+        flex-direction: column; /* Logo+Naam upar, links neeche */
+        padding: 12px 15px;
+        gap: 10px;
+    }
+
+    #brand {
+        justify-content: center;
+    }
+
+    #ngo-name {
+        font-size: 18px; /* Thoda chhota size taaki ek line mein aa jaye */
+    }
+
+    #nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    #nav-links a {
+        font-size: 15px; /* Links ka size thoda compact */
+    }
 }

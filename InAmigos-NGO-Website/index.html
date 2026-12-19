@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>InAmigo Foundation NGO</title>
     <link rel = "stylesheet" href = "style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/jpeg" href="Inamigo logo.jpg">
 </head>
 <body>
     <header>
@@ -24,10 +26,16 @@
        <main>
             <section id="home">
                 <div id = "hero-content">
-                    <h1>Together, We Can Create a Better Tomorrow</h1>
+                <span id="hero-badge">Non-Profit Organization • Est. 2020</span>
+                    <h1>Together, We Can Create a <span class = "highlight">Better Tomorrow</span></h1>
                     <p>Uniting Minds for Change – Working together to build an inclusive and empowered society.</p>
-                    <a id = "hero-btn" href = "#contact">Join Our Mission</a>
+                    <div id="hero-buttons">
+                        <a id="hero-btn" href="#contact">Join Our Mission</a>
+                        <a id="hero-btn-outline" href="#projects">Explore Projects</a>
+                    </div>
+                    <p id="hero-tags">Education • Animal Welfare • Environment • Women's Empowerment</p>
                 </div>
+                
                 <div id = "hero-image">
                     <img src = "home.jpeg" alt = "InAmigos Foundation community activities"/>
                 </div>
@@ -43,6 +51,21 @@
                 </div>
             </section>
 
+            <section id="impact">
+                <div class="impact-box">
+                    <h3>5+</h3>
+                    <p>Core Projects</p>
+                </div>
+                <div class="impact-box">
+                    <h3>2020</h3>
+                    <p>Founded in Bilaspur, CG</p>
+                </div>
+                <div class="impact-box">
+                    <h3>500+</h3>
+                    <p>Lives Impacted</p>
+                </div>
+            </section>
+
             <section id = "projects">
                 <h2 id = "pro">Our Projects</h2>
                 <div id = "project-grid">
@@ -51,7 +74,7 @@
                         <h3>SEWA</h3>
                         <p>Serving Humanity with Compassion</p>
                         <p>Project Sewa supports underprivileged communities by providing nutritious meals and essential clothing.</p>
-                        <a href = "#">Learn More &rarr; </a>
+                        <a href = "https://inamigosfoundation.org.in/causes/sewa">Learn More &rarr; </a>
                     </div>
                     <div class = "pro-card">
                         <img src = "2bachpanShala.jpeg" alt = "bachpanShala"/>
@@ -62,7 +85,7 @@
                     </div>
                     <div class = "pro-card">
                         <img src = "3jeev .jpeg" alt = "jeev"/>
-                        <h3>Jeev</h3>
+                        <h3>JEEV</h3>
                         <p>Empowering Lives, Spreading Compassion </p>
                         <p>Project Jeev supports stray animals through daily feeding, temporary shelters, and care from dedicated volunteers.</p>
                         <a href = "#">Learn More &rarr; </a>
